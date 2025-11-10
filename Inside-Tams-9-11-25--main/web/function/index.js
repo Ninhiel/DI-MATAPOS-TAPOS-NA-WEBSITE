@@ -1112,7 +1112,7 @@ document.querySelectorAll("nav a").forEach((link) => {
             e.preventDefault();
             openSection(
                 "Certificate",
-                "View and verify issued certificates for student achievements and completed programs."
+                "View and verify issued certificates for student achievements and completed programs.<br><br><img id='certificateImg' src='../function/REDCROSS CERTIFICATE.jpg' alt='Certificate Photo' style='max-width:100%; height:auto; border:1px solid #ccc; padding:10px;'>"
             );
         });
     } else if (href === "teachers.html") {
